@@ -70,6 +70,7 @@ Read and write operations are separate tools. Tools that delete, revoke or overw
 | Account and billing | `get_account`, `get_pricing`, `get_usage`, `create_checkout_link`, `list_invoices` |
 | Analytics, keys, domains and team | `get_analytics`, `list_api_keys`, `create_public_key`, `revoke_key`, `get_domains`, `set_domains`, `list_members`, `invite_member`, `revoke_invite` |
 | Shopify | `list_shopify_products`, `link_model_to_product`, `unlink_model`, `list_shopify_posters`, `set_poster_active`, `submit_request` |
+| Stores and product links | `list_stores`, `list_store_products`, `list_product_links`, `sync_store_catalog`, `import_store_catalog`, `link_store_product`, `set_product_link_active`, `set_store_product_kind`, `unlink_store_product` |
 
 `create_checkout_link` only returns a payment page. Payments are completed by you, never by the tool.
 
