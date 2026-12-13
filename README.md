@@ -2,7 +2,7 @@
 
 [![Vizbl MCP connector](https://glama.ai/mcp/connectors/io.github.VIZBL/vizbl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.VIZBL/vizbl)
 
-Connect Claude and other AI assistants to [Vizbl](https://vizbl.com) and set up try-on widgets for your store from the chat. Ask in plain words ("add a try-in-room button to my rug pages", "make wall art buttons for these 40 posters") and the assistant prepares the products in Vizbl and returns the snippet or Shopify setting for each product page.
+Connect Claude and other AI assistants to [Vizbl](https://vizbl.com), the AI visual shopping widget for online stores, and set it up for your store from the chat. One Vizbl widget combines an AI Shopping Assistant, a Room Viewer for home products, AI Virtual Try-On and add to cart. Ask in plain words ("add room viewer buttons to my rug pages", "make wall art buttons for these 40 posters") and the assistant prepares the products in Vizbl and returns the snippet or Shopify setting for each product page.
 
 | Widget | What the shopper does | What you give Vizbl |
 | --- | --- | --- |
